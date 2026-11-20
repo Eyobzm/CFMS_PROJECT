@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+cfms/frontend/node_modules/
+cfms/backend/venv/
+.venv/
+
+# Build output
+dist/
+cfms/frontend/dist/
+build/
+
+# Environment & secrets
+.env
+.env.local
+.env.production
+cfms/backend/.env
+cfms/frontend/.env
+cfms/frontend/.env.production
+
+# Database
+*.db
+cfms/backend/cfms.db
+
+# Uploads
+cfms/backend/uploads/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

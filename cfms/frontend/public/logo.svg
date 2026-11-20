@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="AME Machinery">
+  <rect width="48" height="48" rx="10" fill="#1F4E79"/>
+  <path d="M8 34 L16 18 L24 26 L32 14 L40 34 Z" fill="#F59E0B" opacity="0.95"/>
+  <rect x="14" y="30" width="20" height="6" rx="1" fill="#2E75B6"/>
+  <circle cx="17" cy="36" r="2.5" fill="#E2E8F0"/>
+  <circle cx="31" cy="36" r="2.5" fill="#E2E8F0"/>
+  <path d="M22 10 L26 10 L24 16 Z" fill="#F59E0B"/>
+</svg>
